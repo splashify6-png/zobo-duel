@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "ZoboDuel8cca",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
